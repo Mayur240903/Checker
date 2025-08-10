@@ -1,0 +1,1 @@
+A fully functional Checker (Draughts) game built using Python, implementing core game logic, board setup, and move validation. This project follows object-oriented programming principles to ensure clean, modular, and maintainable code.
