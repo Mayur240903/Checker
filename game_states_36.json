@@ -1,0 +1,7610 @@
+[
+  {
+    "move_number": 1,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,5": {
+        "color": "RED",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "RED",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 12,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "4.05",
+      "total_moves": 1,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 2,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "3,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,5": {
+        "color": "RED",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "RED",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 12,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "9.20",
+      "total_moves": 2,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 3,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "3,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,5": {
+        "color": "RED",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 12,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "15.56",
+      "total_moves": 3,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 4,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 12,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "20.63",
+      "total_moves": 4,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 5,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 12,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "21.98",
+      "total_moves": 5,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 12
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 6,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,5": {
+        "color": "RED",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 11,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "24.69",
+      "total_moves": 6,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 11,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 11
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 7,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "3,4": {
+        "color": "RED",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 11,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "31.89",
+      "total_moves": 7,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 11,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 11
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 8,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "3,4": {
+        "color": "RED",
+        "king": false
+      },
+      "3,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 11,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "32.88",
+      "total_moves": 8,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 11,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 11
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 9,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "3,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 11,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "34.94",
+      "total_moves": 9,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 11,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 11
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 10,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 11,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "36.74",
+      "total_moves": 10,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 11,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 11
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 11,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 11,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "39.99",
+      "total_moves": 11,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 11,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 11
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 12,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "3,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 11,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "47.98",
+      "total_moves": 12,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 11,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 11
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 13,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "3,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,1": {
+        "color": "RED",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 11,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "49.98",
+      "total_moves": 13,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 11,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 11
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 14,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 10,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "56.25",
+      "total_moves": 14,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 10,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 10
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 15,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 10,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "57.75",
+      "total_moves": 15,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 10,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 10
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 16,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "3,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 10,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "63.64",
+      "total_moves": 16,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 10,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 10
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 17,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "3,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "3,4": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 10,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "70.47",
+      "total_moves": 17,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 10,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 10
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 18,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "3,4": {
+        "color": "RED",
+        "king": false
+      },
+      "4,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 10,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "75.77",
+      "total_moves": 18,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 10,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 10
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 19,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 10,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "105.90",
+      "total_moves": 19,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 10,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 10
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 20,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "RED",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 9,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "108.85",
+      "total_moves": 20,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 9,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 9
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 21,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "2,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 9,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "110.51",
+      "total_moves": 21,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 9,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 9
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 22,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 7,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "115.71",
+      "total_moves": 22,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 7,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 7
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 23,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 7,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "117.14",
+      "total_moves": 23,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 7,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 7
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 24,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "RED",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 7,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "120.00",
+      "total_moves": 24,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 0.0,
+        "max": 0.0,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 7,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 7
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 25,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,5": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 7,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "121.58",
+      "total_moves": 25,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.993988037109375e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 7,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 7
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 26,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "125.30",
+      "total_moves": 26,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.840373112605168e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 27,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 0,
+    "performance_data": {
+      "game_duration": "127.61",
+      "total_moves": 27,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.6981370713975695e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 28,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,2": {
+        "color": "RED",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "WHITE",
+        "king": true
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 1,
+    "performance_data": {
+      "game_duration": "128.96",
+      "total_moves": 28,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.566060747419085e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 1,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 29,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "WHITE",
+        "king": true
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 1,
+    "performance_data": {
+      "game_duration": "132.01",
+      "total_moves": 29,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.4430931354391166e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 1,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 30,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": true
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 1,
+    "performance_data": {
+      "game_duration": "135.72",
+      "total_moves": 30,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.3283233642578124e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 1,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 31,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "3,4": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": true
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 1,
+    "performance_data": {
+      "game_duration": "138.13",
+      "total_moves": 31,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.220958094443044e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 1,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 32,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "3,4": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "WHITE",
+        "king": true
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 2,
+    "performance_data": {
+      "game_duration": "140.12",
+      "total_moves": 32,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.120303153991699e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 2,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 33,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "WHITE",
+        "king": true
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 2,
+    "performance_data": {
+      "game_duration": "142.21",
+      "total_moves": 33,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 3.0257485129616477e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 2,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 34,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "2,3": {
+        "color": "RED",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "WHITE",
+        "king": true
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 2,
+    "performance_data": {
+      "game_duration": "145.82",
+      "total_moves": 34,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 2.9367559096392462e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 2,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 35,
+    "turn": "WHITE",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "RED",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      },
+      "7,6": {
+        "color": "WHITE",
+        "king": true
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 2,
+    "performance_data": {
+      "game_duration": "149.93",
+      "total_moves": 35,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 2.852848597935268e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 2,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  },
+  {
+    "move_number": 36,
+    "turn": "RED",
+    "board_state": {
+      "0,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,5": {
+        "color": "WHITE",
+        "king": false
+      },
+      "0,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,0": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,2": {
+        "color": "RED",
+        "king": false
+      },
+      "1,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "1,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "4,7": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,4": {
+        "color": "WHITE",
+        "king": false
+      },
+      "5,6": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,1": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,3": {
+        "color": "WHITE",
+        "king": false
+      },
+      "6,5": {
+        "color": "WHITE",
+        "king": true
+      },
+      "6,7": {
+        "color": "RED",
+        "king": false
+      },
+      "7,0": {
+        "color": "RED",
+        "king": false
+      },
+      "7,2": {
+        "color": "RED",
+        "king": false
+      },
+      "7,4": {
+        "color": "RED",
+        "king": false
+      }
+    },
+    "red_left": 5,
+    "white_left": 12,
+    "red_kings": 0,
+    "white_kings": 2,
+    "performance_data": {
+      "game_duration": "152.54",
+      "total_moves": 36,
+      "player_move_time_analysis": {
+        "avg": 0,
+        "max": 0,
+        "min": 0
+      },
+      "ai_move_time_analysis": {
+        "avg": 2.773602803548177e-05,
+        "max": 0.0009984970092773438,
+        "min": 0.0
+      },
+      "player_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 0,
+        "remaining_pieces": 5,
+        "opponent_pieces_left": 12
+      },
+      "ai_strategy_effectiveness": {
+        "captures": 0,
+        "kings_created": 2,
+        "remaining_pieces": 12,
+        "opponent_pieces_left": 5
+      },
+      "ai_evaluation_function_accuracy": "0.00",
+      "ai_decisions": [
+        {
+          "move_number": 2,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 4,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 6,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 8,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 10,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 12,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 14,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 16,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 18,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 20,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 22,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 24,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 26,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 28,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 30,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 32,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 34,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        },
+        {
+          "move_number": 36,
+          "decision_type": "minimax",
+          "outcome": "executed"
+        }
+      ]
+    }
+  }
+]
